@@ -1,5 +1,9 @@
 package J04_Loops;
 
 public class C06_square_pattern {
-     
+     public static void main(String[] args) {
+        for(int line=1; line<=4; line++){
+            
+        }   
+     }
 }
