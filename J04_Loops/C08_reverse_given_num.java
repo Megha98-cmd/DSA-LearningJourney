@@ -8,4 +8,6 @@ public class C08_reverse_given_num {
             int lastDigit = n % 10;
             rev = (rev * 10) + lastDigit;
         }
-}
+        System.out.println(rev);
+    
+    }
