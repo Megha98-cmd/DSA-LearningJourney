@@ -1,6 +1,7 @@
  package J04_Loops;
 
 public class C08_reverse_given_num {
+    public static void main(String[] args) {
         int n = 10899;
         int rev = 0;
 
@@ -9,5 +10,5 @@ public class C08_reverse_given_num {
             rev = (rev * 10) + lastDigit;
         }
         System.out.println(rev);
-    
     }
+}    
