@@ -6,7 +6,8 @@ public class C10_break_statement  {
             if(i==3) {
                 break;
             }
-            System.out.println("i am out of the loop");
+            System.out.println(i);
         }
+        System.out.println("i am out of the loop");
     }
 }
