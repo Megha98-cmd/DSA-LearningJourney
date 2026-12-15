@@ -15,5 +15,7 @@ public class C11_multipleOf10 {
            }
            System.out.println(num);
         }while(true);
+
+        sc.close();
     }
 }
