@@ -24,6 +24,7 @@ public class C13_checkPrime {
                 System.out.println("n is not prime");
             }
         }
+        sc.close();
     }
    
 }
