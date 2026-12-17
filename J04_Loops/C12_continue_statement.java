@@ -1,5 +1,12 @@
 package J04_Loops;
 
 public class C12_continue_statement {
-     public static void main(String )
+     public static void main(String args[]) {
+        for(int i=1; i<=5; i++) {
+            if(i==3) {
+                continue;
+            }
+            System.out.println(i);
+        }
+     }
 }
