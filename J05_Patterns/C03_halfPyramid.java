@@ -6,8 +6,9 @@ public class C03_halfPyramid {
 
         for (int line=1; line<=n; line++) {
             for(int number=1; number<=line; number++) {
-                Sy
-            } )
+                System.out.print(number);
+            } 
+            System.out.println();
         }
     }
 }
