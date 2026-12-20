@@ -6,6 +6,13 @@ public class C04_characterPattern {
         char ch = 'A';
 
         //outer loop
-        
+        for(int line=1; line<=n; line++){
+            //inner loop
+            for (int chars=1; chars<=line; chars++){
+                System.out.print(ch);
+                ch++;
+            }
+            System.out.println();
+        }
     }
 }
