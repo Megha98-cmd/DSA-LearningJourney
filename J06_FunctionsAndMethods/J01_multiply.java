@@ -1,5 +1,2 @@
-package J06_Functions&Methods;
+package J06_FunctionsAndMethods;
 
-public class J01_multiply {
-    
-}
