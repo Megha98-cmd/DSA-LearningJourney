@@ -14,4 +14,8 @@ public class J02_factorial {
         }
         return f; //factorial of n
     }
+
+    public static void main(string args[]) {
+        
+    }
 }
