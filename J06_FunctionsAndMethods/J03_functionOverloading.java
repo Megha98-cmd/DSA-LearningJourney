@@ -7,5 +7,10 @@ public class J03_functionOverloading {
     public static int sum(int a, int b) {
         return a + b;
     }
+
+    //func to calc sum of 3 nums
+    public static int sum(int a, int b, int c) {
+        return a + b + c;
+    }
  }    
 }
