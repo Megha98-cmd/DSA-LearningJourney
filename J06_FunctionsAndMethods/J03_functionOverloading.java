@@ -12,5 +12,9 @@ public class J03_functionOverloading {
     public static int sum(int a, int b, int c) {
         return a + b + c;
     }
+
+    public static voiid main(String args[]) {
+        
+    }
  }    
 }
