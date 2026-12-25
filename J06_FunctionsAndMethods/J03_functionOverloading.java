@@ -1,7 +1,7 @@
 package J06_FunctionsAndMethods;
 
 public class J03_functionOverloading {
-    
+
     //func to calc sum of 2 nums
     public static int sum(int a, int b) {
         return a + b;
@@ -12,9 +12,9 @@ public class J03_functionOverloading {
         return a + b + c;
     }
 
-    public static void main(String args[]) {
-        System.out.println(sum(10, 20)); // calls the first sum function
-        System.out.println(sum(10, 20, 30)); // calls the second sum
+    public static void main(String[] args) {
+        System.out.println(sum(10, 20)); //calls sum(int a, int b)
+        System.out.println(sum(10, 20, 30)); //calls sum(int a, int b, int c)
     }
  }    
 
