@@ -13,8 +13,8 @@ public class J03_functionOverloading {
     }
 
     public static void main(String[] args) {
-        System.out.println(sum(5, 6)); //calls sum(int a, int b)
-        System.out.println(sum(8, 2, 9)); //calls sum(int a, int b, int c)
+        System.out.println(sum(5, 6)); //calls first sum
+        System.out.println(sum(8, 2, 9)); //calls second sum
     }
  }    
 
