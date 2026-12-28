@@ -2,4 +2,8 @@ package J06_FunctionsAndMethods;
 
 public class J04_DatatypeOverloading {
     
+    //func to cal int sum
+    public static int sum(int a, int b){
+        return a+b;
+    }   
 }
