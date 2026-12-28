@@ -6,4 +6,6 @@ public class J04_DatatypeOverloading {
     public static int sum(int a, int b){
         return a+b;
     }   
+
+    //func to cal float sum
 }
