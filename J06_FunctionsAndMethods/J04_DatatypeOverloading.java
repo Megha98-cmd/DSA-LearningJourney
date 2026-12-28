@@ -8,5 +8,7 @@ public class J04_DatatypeOverloading {
     }   
 
     //func to cal float sum
-    
+    public static float sum(float a, float b){
+        return a+b;
+    }
 }
