@@ -7,7 +7,6 @@ public class J01_multiply {
         return product;
     }
 
-
     public static void main(String args[]) {
         int a = 3;
         int b = 4;
