@@ -11,4 +11,7 @@ public class J04_DatatypeOverloading {
     public static float sum(float a, float b){
         return a+b;
     }
+    public static void main (String args[]) {
+        
+    }
 }
