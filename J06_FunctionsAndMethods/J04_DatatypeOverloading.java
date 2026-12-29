@@ -13,5 +13,6 @@ public class J04_DatatypeOverloading {
     }
     public static void main (String args[]) {
         System.out.println(sum(3, 5));
+        System.out.println(sum(3.5f, 5.5f));
     }
 }
