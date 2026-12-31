@@ -6,6 +6,7 @@ public class C12_practice_ques2 {
         int side = sc.nextInt();
         int area = side * side;
         System.out.println( "Area of the square is: " + area);
+        sc.close();
     }
     
 }
