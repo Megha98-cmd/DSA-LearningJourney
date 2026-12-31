@@ -6,6 +6,6 @@ public class C09_type_conversion {
         float number = sc.nextInt(); 
         System.out.println(number);
 
-       
+       sc.close();
     }
 }
