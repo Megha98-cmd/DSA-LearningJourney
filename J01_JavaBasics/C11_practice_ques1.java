@@ -8,8 +8,8 @@ public class C11_practice_ques1 {
         int C = sc.nextInt();
         int average = (A + B + C) / 3;
         System.out.println( "average is: " + average);
-    }
-    sc.close();     
+        sc.close();
+    }     
 }
 
 
