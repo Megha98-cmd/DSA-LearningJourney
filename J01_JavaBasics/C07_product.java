@@ -7,5 +7,6 @@ public class C07_product {
         float b = sc.nextFloat();
         float product = a * b;
         System.out.println(product);
+        sc.close();
     }
 }
