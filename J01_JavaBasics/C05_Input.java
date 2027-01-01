@@ -11,6 +11,7 @@ public class C05_Input {
 
        int number = sc.nextInt();
        System.out.println(number);
+       sc.close();
     }   
 } 
     
